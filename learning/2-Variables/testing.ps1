@@ -1,0 +1,1 @@
+$myFirstVar = "Hello world"
